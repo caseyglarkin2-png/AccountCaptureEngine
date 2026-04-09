@@ -1,0 +1,6 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="8" y="8" width="240" height="240" rx="28" fill="#050505" stroke="#27272A" stroke-width="4"/>
+  <text x="42" y="148" fill="#FFFFFF" font-family="Geist, Inter, Helvetica Neue, Arial, sans-serif" font-size="108" font-weight="800" letter-spacing="-8">D</text>
+  <text x="106" y="148" fill="#00FFC2" font-family="Geist, Inter, Helvetica Neue, Arial, sans-serif" font-size="108" font-weight="900" letter-spacing="-10">?!</text>
+  <rect x="42" y="180" width="172" height="8" rx="4" fill="#00FFC2" fill-opacity="0.85"/>
+</svg>
